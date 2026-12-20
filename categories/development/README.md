@@ -20,7 +20,7 @@ Package archives, language tools, containers, source code and documentation.
 | [Docker Compose](https://github.com/docker/compose/releases) | Standalone and plugin binaries for multi-container deployments. | Release |
 | [Docker packages](https://download.docker.com/linux/) | Docker Engine, containerd and plugin package trees by distro. | Collection |
 | [K3s air gap](https://docs.k3s.io/installation/airgap) | Offline Kubernetes installation resources and air-gap image bundles. | Release |
-| [Skopeo](https://github.com/containers/skopeo) | Tool for copying OCI images between registries and local archives. | Repository |
+| [Skopeo](https://github.com/podman-container-tools/skopeo) | Tool for copying OCI images between registries and local archives. | Repository |
 
 ## Language packages
 
@@ -69,7 +69,7 @@ Package archives, language tools, containers, source code and documentation.
 
 | Resource | Description | Type |
 | --- | --- | --- |
-| [Git](https://git-scm.com/downloads) | Distributed source control installers and source. | Release |
+| [Git](https://git-scm.com/install/) | Distributed source control installers and source. | Release |
 | [GNU source archive](https://ftp.gnu.org/gnu/?C=S%3BO%3DA) | GNU source distributions for shells, file tools, compilers and libraries. | Collection |
 | [IANA time zones](https://www.iana.org/time-zones) | Global time zone rules and conversion code. | Collection |
 | [Linux From Scratch](https://www.linuxfromscratch.org/lfs/downloads/) | Detailed source-based Linux build books and package lists. | Collection |

@@ -2,18 +2,18 @@
 
 Free software, manuals, maps and data for offline and off-grid projects. The directory links to the sources rather than storing the files here.
 
-[All 898 resources (CSV)](directory.csv) · [Offline search (HTML)](Outpost.html) · 12 December 2026
+[All 904 resources (CSV)](directory.csv) · [Offline search (HTML)](Outpost.html) · 20 December 2026
 
 ## Home and workshop
 
-- [Food, water and health](categories/food-water-health/README.md) (32): Gardening, livestock, preservation, drinking water, sanitation and first aid
+- [Food, water and health](categories/food-water-health/README.md) (36): Gardening, livestock, preservation, drinking water, sanitation and first aid
 - [Power, trades and preparedness](categories/power-trades/README.md) (26): Solar power, batteries, generators, repairs and emergency plans
-- [Fabrication and electronics](categories/fabrication-electronics/README.md) (48): CAD, 3D printing, circuits and microcontrollers
+- [Fabrication and electronics](categories/fabrication-electronics/README.md) (49): CAD, 3D printing, circuits and microcontrollers
 - [Historical trades](categories/historical-trades/README.md) (24): Older books on farming, machinery and handcrafts
 
 ## Maps and communications
 
-- [Maps and navigation](categories/maps/README.md) (28): Topographic maps, charts, regional data and navigation apps
+- [Maps and navigation](categories/maps/README.md) (29): Topographic maps, charts, regional data and navigation apps
 - [Weather and earth science](categories/weather/README.md) (11): Weather stations, climate records, water levels and astronomy
 - [Radio](categories/radio/README.md) (95): Broadcast schedules, frequency tables and amateur radio software
 - [Mesh and local communications](categories/mesh/README.md) (77): LoRa, Reticulum, Wi-Fi mesh, messaging and voice

@@ -12,6 +12,7 @@ Topographic maps, nautical charts, geographic data and offline navigation softwa
 | --- | --- | --- |
 | [GDAL](https://gdal.org/en/stable/download.html) | Raster and vector data conversion and projection utilities. | Release |
 | [GPSBabel](https://www.gpsbabel.org/download.html) | GPS track, route and waypoint conversion. | Release |
+| [GPXSee](https://gpxsee.org/) | GPS track viewer with elevation profiles and support for offline maps. | Release |
 | [Nominatim](https://github.com/osm-search/Nominatim) | Local address and place search from OSM. | Repository |
 | [OpenAndroMaps](https://www.openandromaps.org/en/downloads) | Regional hiking and cycling vector maps. | Collection |
 | [OpenCPN](https://opencpn.org/OpenCPN/info/downloadopencpn.html) | Marine chart viewing and navigation software. | Release |

@@ -4,7 +4,7 @@
 
 Extension publications, field manuals and printable references on food production, water and health.
 
-[Community and clinical health](#community-and-clinical-health) · [Drinking water](#drinking-water) · [First aid and health](#first-aid-and-health) · [Food gardens](#food-gardens) · [Food preservation](#food-preservation) · [Livestock and bees](#livestock-and-bees) · [Protected growing](#protected-growing) · [Sanitation](#sanitation) · [Soil and irrigation](#soil-and-irrigation)
+[Community and clinical health](#community-and-clinical-health) · [Drinking water](#drinking-water) · [First aid and health](#first-aid-and-health) · [Food gardens](#food-gardens) · [Food preservation](#food-preservation) · [Livestock and bees](#livestock-and-bees) · [Pantry inventory](#pantry-inventory) · [Protected growing](#protected-growing) · [Sanitation](#sanitation) · [Soil and irrigation](#soil-and-irrigation)
 
 ## Community and clinical health
 
@@ -12,7 +12,7 @@ Extension publications, field manuals and printable references on food productio
 | --- | --- | --- |
 | [Hesperian health guides, individual chapters](https://languages.hesperian.org/pages/en/pdf.html) | Individual chapters from Where There Is No Doctor, Where There Is No Dentist and other manuals. Full books may cost extra. | Collection |
 | [WHO and ICRC Basic Emergency Care](https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured) | Workbook and teaching materials for frontline healthcare workers managing acute illness or injury with limited resources. | Collection |
-| [WHO Psychological First Aid](https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf) | Field guide on practical support, listening and connecting people with help after a distressing event. | PDF |
+| [WHO Psychological First Aid](https://iris.who.int/server/api/core/bitstreams/e7e129fb-b306-496d-84a5-67bb70abc130/content) | Field guide on practical support, listening and connecting people with help after a distressing event. | PDF |
 
 ## Drinking water
 
@@ -21,6 +21,7 @@ Extension publications, field manuals and printable references on food productio
 | [CDC emergency water and hygiene toolkit](https://www.cdc.gov/water-emergency/communication-resources/) | Printable multilingual material on safe water, cistern cleanup after floods and preventing diarrheal illness. | Collection |
 | [CDC emergency water storage](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html) | Household water planning, choosing and cleaning containers, storage and replacement. | Reference |
 | [CDC Make Water Safe During an Emergency](https://www.cdc.gov/water-emergency/media/pdfs/make-water-safe-during-emergency-p.pdf) | Compact printable reference for emergency treatment of drinking water and circumstances where treatment is inadequate. | PDF |
+| [EPANET](https://www.epa.gov/water-research/epanet) | EPA software for modeling flow and pressure in water networks with pipes, pumps and tanks. | Release |
 
 ## First aid and health
 
@@ -34,6 +35,7 @@ Extension publications, field manuals and printable references on food productio
 
 | Resource | Description | Type |
 | --- | --- | --- |
+| [Manage Insects on Your Farm](https://www.sare.org/wp-content/uploads/Manage-Insects-on-Your-Farm.pdf) | SARE handbook on beneficial insects, habitat and ecological pest management. | PDF |
 | [NC State Extension Gardener Handbook](https://content.ces.ncsu.edu/extension-gardener-handbook) | Regional chapters covering soil, vegetables, fruit, propagation, insects, plant diseases and diagnostics. | Collection |
 | [Organic Seed Alliance seed-saving guide](https://seedalliance.org/wp-content/uploads/2010/04/seed_saving_guide.pdf) | Plant selection, pollination, maintaining varieties, harvesting, cleaning and storing seed, with a crop chart. | PDF |
 | [UGA Home Gardening, Bulletin 557](https://site.extension.uga.edu/colquittag/files/2023/10/Home-Gardening.pdf) | Southern vegetable production from garden preparation and cultivation through harvesting and storage. | PDF |
@@ -60,6 +62,12 @@ Extension publications, field manuals and printable references on food productio
 | [UGA Management Guide for the Backyard Flock](https://fieldreport.caes.uga.edu/wp-content/uploads/generated-pub-pdfs/C-969.pdf) | University of Georgia Extension circular 969 on housing, feed and care of backyard chickens. | PDF |
 | [USDA Defend the Flock](https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/resources) | Backyard poultry biosecurity materials, avian influenza fact sheets, signs of illness, posters and an educator kit. | Collection |
 
+## Pantry inventory
+
+| Resource | Description | Type |
+| --- | --- | --- |
+| [Grocy](https://grocy.info/) | Self-hosted pantry inventory with use-by dates and shopping lists. | Release |
+
 ## Protected growing
 
 | Resource | Description | Type |
@@ -79,6 +87,7 @@ Extension publications, field manuals and printable references on food productio
 
 | Resource | Description | Type |
 | --- | --- | --- |
+| [Managing Cover Crops Profitably, 3rd edition](https://www.sare.org/wp-content/uploads/Managing-Cover-Crops-Profitably.pdf) | SARE handbook on cover crop selection, planting dates and crop rotations, with profiles of individual crops. | PDF |
 | [SARE Building Soils for Better Crops](https://www.sare.org/resources/building-soils-for-better-crops/) | Full soil management book covering organic matter, soil biology, erosion, compost and nutrient management. | Collection |
 | [SARE Cover Crops for Sustainable Crop Rotations](https://www.sare.org/resources/cover-crops/) | Short guide to cover crop selection, timing and integration into crop rotations. | Collection |
 | [SARE Smart Water Use on Your Farm or Ranch](https://www.sare.org/resources/smart-water-use-on-your-farm-or-ranch/) | Water budgeting, soil moisture, water conservation and irrigation management examples. | Collection |

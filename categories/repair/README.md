@@ -46,7 +46,7 @@ Boot media, disk recovery utilities, drivers, firmware and repair manuals.
 
 | ZIM file | Subject | Edition | Size |
 | --- | --- | --- | ---: |
-| [iFixit English ZIM](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/ifixit/ifixit_en_all_2025-12.zim) | English illustrated repair guides in a single portable archive. | 2025-12 | 3.3 GB |
+| [iFixit English ZIM](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/ifixit/ifixit_en_all_2026-12.zim) | English illustrated repair guides in a single portable archive. | 2026-12 | 4064 MiB |
 
 Other editions: [iFixit](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/ifixit/)
 

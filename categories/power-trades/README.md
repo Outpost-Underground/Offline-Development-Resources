@@ -18,7 +18,7 @@ Equipment manuals, construction references and emergency plans. Individual manua
 
 | Resource | Description | Type |
 | --- | --- | --- |
-| [ASE automobile and light truck study guide](https://www.ase.com/uploads/ASE_Automobile_Study_Guide_2025_V2.pdf) | Technician task lists and diagnostic practice questions covering engine, drivetrain, steering, brakes, electrical systems and climate control. | PDF |
+| [ASE automobile and light truck study guide](https://ase.com/wp-content/uploads/ASE_Automobile_Study_Guide.pdf) | Technician task lists and diagnostic practice questions covering engine, drivetrain, steering, brakes, electrical systems and climate control. | PDF |
 | [Delco Remy starting and charging diagnostics](https://www.delcoremy.com/getmedia/30ff0e99-7084-451b-8f2a-6745dd18a3b5/DelcoRemy_DiagnosticManual_Updated_Digital.pdf.aspx) | Illustrated diagnostic procedures for starter motors, alternators, batteries and electrical circuits. | File |
 
 ## Battery storage
@@ -50,7 +50,7 @@ Equipment manuals, construction references and emergency plans. Individual manua
 
 | Resource | Description | Type |
 | --- | --- | --- |
-| [Copper Tube Handbook](https://www.copper.org/publications/pub_list/pdf/copper_tube_handbook.pdf) | Copper piping dimensions, applications, joining methods, fittings and engineering tables for plumbing trades. | PDF |
+| [Copper Tube Handbook](https://copper.org/wp-content/uploads/2026/12/CDA_Copper_Tube_Handbook-A4015.pdf) | Copper piping dimensions, applications, joining methods, fittings and engineering tables for plumbing trades. | PDF |
 | [Gypsum Construction Handbook](https://www.usg.com/en-CA/learning-reference/gypsum-construction-handbook) | Downloadable chapters on drywall, joint treatment, surface finishing, repairs and interior construction systems. | Collection |
 | [PEX plumbing design and installation guide](https://plasticpipe.org/common/Uploaded%20files/Technical/PEX%20Plumbing%20Design%20Installation%20Guide%20Third%20Edition.pdf) | Third-edition industry guide for PEX hot- and cold-water systems, layouts, fittings and installation practices. | PDF |
 | [US DOE Energy Saver guide](https://www.energy.gov/sites/prod/files/2022-08/energy-saver-guide-2022.pdf) | Household guide to reducing energy demand through weatherization, insulation, efficient appliances, HVAC and water heating. | PDF |

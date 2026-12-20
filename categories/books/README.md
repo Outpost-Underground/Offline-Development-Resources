@@ -82,19 +82,19 @@ Other editions: [DevDocs](https://mirror-sites-fr.mblibrary.info/mirror-sites/do
 | [Wikipedia on astronomy](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/wikipedia_en_astronomy_maxi_2026-11.zim) | 2026-11 | 1.2 GB |
 | [Wikipedia on chemistry](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/wikipedia_en_chemistry_maxi_2026-10.zim) | 2026-10 | 366 MB |
 | [Wikipedia on climate change](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/wikipedia_en_climate-change_maxi_2026-10.zim) | 2026-10 | 182 MB |
-| [Wikipedia on computing](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/wikipedia_en_computer_maxi_2026-09.zim) | 2026-09 | 868 MB |
+| [Wikipedia on computing](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/wikipedia_en_computer_maxi_2026-12.zim) | 2026-12 | 1030.8 MiB |
 | [Wikipedia on geography](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/wikipedia_en_geography_maxi_2026-10.zim) | 2026-10 | 1.1 GB |
 | [Wikipedia on history](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/wikipedia_en_history_maxi_2026-10.zim) | 2026-10 | 1.9 GB |
 | [Wikipedia on knots and ropework](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/wikipedia_en_knots_maxi_2026-10.zim) | 2026-10 | 13 MB |
-| [Wikipedia on mathematics](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/wikipedia_en_mathematics_maxi_2026-09.zim) | 2026-09 | 950 MB |
+| [Wikipedia on mathematics](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/wikipedia_en_mathematics_maxi_2026-12.zim) | 2026-12 | 933.9 MiB |
 | [Wikipedia on medicine](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/wikipedia_en_medicine_maxi_2026-10.zim) | 2026-10 | 1.7 GB |
 | [Wikipedia on physics](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/wikipedia_en_physics_maxi_2026-10.zim) | 2026-10 | 870 MB |
 | [Wikisource (illustrated)](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikisource/wikisource_en_all_maxi_2026-09.zim) | 2026-09 | 8.0 GB |
 | [Wikisource (no images)](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikisource/wikisource_en_all_nopic_2026-09.zim) | 2026-09 | 3.6 GB |
 | [Wikiversity (illustrated)](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikiversity/wikiversity_en_all_maxi_2026-11.zim) | 2026-11 | 2.0 GB |
 | [Wikiversity (no images)](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikiversity/wikiversity_en_all_nopic_2026-11.zim) | 2026-11 | 1.5 GB |
-| [Wikivoyage (illustrated)](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikivoyage/wikivoyage_en_all_maxi_2026-09.zim) | 2026-09 | 1.0 GB |
-| [Wikivoyage (no images)](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikivoyage/wikivoyage_en_all_nopic_2026-09.zim) | 2026-09 | 260 MB |
+| [Wikivoyage (illustrated)](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikivoyage/wikivoyage_en_all_maxi_2026-12.zim) | 2026-12 | 1030.9 MiB |
+| [Wikivoyage (no images)](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikivoyage/wikivoyage_en_all_nopic_2026-12.zim) | 2026-12 | 265.7 MiB |
 | [Wiktionary (no images)](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wiktionary/wiktionary_en_all_nopic_2026-11.zim) | 2026-11 | 14 GB |
 
 Other editions: [Wikibooks](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikibooks/) · [Wikipedia](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikipedia/) · [Wikisource](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikisource/) · [Wikiversity](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikiversity/) · [Wikivoyage](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wikivoyage/) · [Wiktionary](https://mirror-sites-fr.mblibrary.info/mirror-sites/download.kiwix.org/zim/wiktionary/)

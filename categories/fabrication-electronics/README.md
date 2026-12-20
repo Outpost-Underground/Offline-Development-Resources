@@ -36,6 +36,7 @@ CAD files, 3D printing, CNC, circuit design and microcontrollers.
 | [Inkscape](https://inkscape.org/release/) | SVG vector editing for labels, faceplates, stencils and cutting templates. | Release |
 | [LibreCAD](https://librecad.org/) | Desktop drafting tools for DXF drawings, templates and dimensioned flat parts. | Release |
 | [OpenSCAD](https://openscad.org/downloads.html) | Script-driven solid modeler for generating dimensioned spacers, adapters and enclosures. | Release |
+| [QElectroTech](https://qelectrotech.org/download/) | Desktop editor for electrical schematics and wiring diagrams. | Release |
 | [SolveSpace](https://solvespace.com/download.pl) | Lightweight constraint-based 2D and 3D CAD for sketches, mechanisms and individual parts. | Release |
 
 ## Electronics education
