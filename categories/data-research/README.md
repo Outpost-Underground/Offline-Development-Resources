@@ -15,6 +15,7 @@ Public datasets, research archives, statistical software and database tools.
 | [GNU Octave](https://octave.org/download) | Numerical computing environment for engineering calculations and plotting. | Release |
 | [JupyterLab](https://github.com/jupyterlab/jupyterlab/releases) | Local notebooks for calculations, interactive lessons and scientific data. | Release |
 | [Maxima](https://maxima.sourceforge.io/download.html) | Symbolic algebra, equation solving and calculus software. | Release |
+| [Qalculate!](https://qalculate.github.io/downloads.html) | Desktop calculator for unit conversions, equations and plotting. Includes a portable Windows version. | Release |
 | [R statistical computing](https://cran.r-project.org/) | Statistical environment, manuals and package catalog. | Release |
 | [SQLite](https://www.sqlite.org/download.html) | Portable database utilities, libraries, documentation and source. | Release |
 | [Zotero Better BibTeX](https://retorque.re/zotero-better-bibtex/installation/) | Bibliography export extension for local scholarly documents. | Release |
@@ -37,7 +38,7 @@ Public datasets, research archives, statistical software and database tools.
 | [OpenAlex public snapshot](https://help.openalex.org/access/snapshot/) | Free quarterly files for publications, researchers, institutions and citations. | Collection |
 | [Planetary Data System](https://pds.nasa.gov/) | NASA planetary data and instrument archives. | Collection |
 | [Project Gutenberg metadata](https://www.gutenberg.org/ebooks/offline_catalogs.html) | Machine-readable offline catalogs for building ebook search. | Collection |
-| [PubMed baseline](https://www.nlm.nih.gov/databases/download/pubmed_medline.html) | MEDLINE and PubMed citations, abstracts and subsequent updates. | Collection |
+| [PubMed baseline](https://ftp.ncbi.nlm.nih.gov/pubmed/) | MEDLINE and PubMed citations, abstracts and subsequent updates. | Collection |
 | [PubMed Central open subset](https://pmc.ncbi.nlm.nih.gov/tools/openftlist/) | Permitted full-text biomedical literature and machine-readable files. | Collection |
 | [Stack Exchange data dumps](https://stackoverflow.com/help/data-dumps) | Site data downloads for Stack Exchange account holders. Separate terms apply to reuse. | Collection |
 | [US Census data](https://www2.census.gov/programs-surveys/acs/summary_file/) | American Community Survey summary files and supporting documentation. | Collection |

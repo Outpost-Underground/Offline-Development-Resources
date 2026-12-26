@@ -35,9 +35,11 @@ Extension publications, field manuals and printable references on food productio
 
 | Resource | Description | Type |
 | --- | --- | --- |
+| [Crop Rotation on Organic Farms](https://www.sare.org/wp-content/uploads/Crop-Rotation-on-Organic-Farms.pdf) | SARE manual on planning crop sequences and keeping field records (2009). | PDF |
 | [Manage Insects on Your Farm](https://www.sare.org/wp-content/uploads/Manage-Insects-on-Your-Farm.pdf) | SARE handbook on beneficial insects, habitat and ecological pest management. | PDF |
 | [NC State Extension Gardener Handbook](https://content.ces.ncsu.edu/extension-gardener-handbook) | Regional chapters covering soil, vegetables, fruit, propagation, insects, plant diseases and diagnostics. | Collection |
 | [Organic Seed Alliance seed-saving guide](https://seedalliance.org/wp-content/uploads/2010/04/seed_saving_guide.pdf) | Plant selection, pollination, maintaining varieties, harvesting, cleaning and storing seed, with a crop chart. | PDF |
+| [Steel in the Field](https://www.sare.org/wp-content/uploads/Steel-in-the-Field.pdf) | Illustrated SARE guide to tools for mechanical weed control (2001). | PDF |
 | [UGA Home Gardening, Bulletin 557](https://site.extension.uga.edu/colquittag/files/2023/10/Home-Gardening.pdf) | Southern vegetable production from garden preparation and cultivation through harvesting and storage. | PDF |
 
 ## Food preservation
@@ -87,6 +89,7 @@ Extension publications, field manuals and printable references on food productio
 
 | Resource | Description | Type |
 | --- | --- | --- |
+| [EPA Storm Water Management Model (SWMM)](https://www.epa.gov/water-research/storm-water-management-model-swmm) | Software, source code and manuals for modeling rainfall runoff and drainage systems. | Release |
 | [Managing Cover Crops Profitably, 3rd edition](https://www.sare.org/wp-content/uploads/Managing-Cover-Crops-Profitably.pdf) | SARE handbook on cover crop selection, planting dates and crop rotations, with profiles of individual crops. | PDF |
 | [SARE Building Soils for Better Crops](https://www.sare.org/resources/building-soils-for-better-crops/) | Full soil management book covering organic matter, soil biology, erosion, compost and nutrient management. | Collection |
 | [SARE Cover Crops for Sustainable Crop Rotations](https://www.sare.org/resources/cover-crops/) | Short guide to cover crop selection, timing and integration into crop rotations. | Collection |

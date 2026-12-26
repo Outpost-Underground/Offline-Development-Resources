@@ -171,8 +171,8 @@ Station directories, broadcast schedules, band charts and radio software.
 | [Airspy SDR#](https://airspy.com/download/) | Windows receiver package, drivers and utilities for supported software-defined radios. | Release |
 | [Artemis](https://github.com/AresValley/Artemis/releases) | Searchable signal-reference collection with spectrum images and example recordings. | Release |
 | [OpenWebRX](https://www.openwebrx.de/) | Browser-accessible SDR receiver for sharing a locally attached radio on a LAN. | Collection |
-| [Osmocom RTL-SDR Windows tools](https://ftp.osmocom.org/binaries/windows/rtl-sdr/) | Windows RTL-SDR utilities and libraries for receiver testing and local radio capture. | Release |
 | [RTL-SDR Blog drivers](https://github.com/rtlsdrblog/rtl-sdr-blog) | Osmocom-derived driver source with support for RTL-SDR Blog V3 and V4 hardware. | Repository |
+| [RTL-SDR tools for Windows x64 (MSYS2)](https://packages.msys2.org/packages/mingw-w64-ucrt-x86_64-rtl-sdr) | Receiver testing and radio capture tools. Requires MSYS2 and its package dependencies. No standalone ZIP or 32-bit build at this link. | Release |
 | [rtl_433](https://github.com/merbanan/rtl_433/releases) | Decodes telemetry from supported weather stations, thermometers and household sensors with an SDR. | Release |
 | [SDR++](https://github.com/AlexandreRouma/SDRPlusPlus/releases) | Multiplatform SDR receiver with spectrum display, tuning and multiple demodulation modes. | Release |
 | [SDRangel](https://github.com/f4exb/sdrangel/releases) | Modular radio software with AM, FM, SSB and specialist signal-processing plugins. | Release |

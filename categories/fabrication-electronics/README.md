@@ -4,7 +4,7 @@
 
 CAD files, 3D printing, CNC, circuit design and microcontrollers.
 
-[Board design and simulation](#board-design-and-simulation) · [CNC and machine control](#cnc-and-machine-control) · [Design and drafting](#design-and-drafting) · [Electronics education](#electronics-education) · [Firmware and microcontrollers](#firmware-and-microcontrollers) · [Open hardware plans](#open-hardware-plans) · [Parametric part libraries](#parametric-part-libraries) · [Printable parts and models](#printable-parts-and-models) · [Printer software and firmware](#printer-software-and-firmware)
+[Board design and simulation](#board-design-and-simulation) · [CNC and machine control](#cnc-and-machine-control) · [Design and drafting](#design-and-drafting) · [Electronics education](#electronics-education) · [Firmware and microcontrollers](#firmware-and-microcontrollers) · [Open hardware plans](#open-hardware-plans) · [Parametric part libraries](#parametric-part-libraries) · [Parts inventory](#parts-inventory) · [Printable parts and models](#printable-parts-and-models) · [Printer software and firmware](#printer-software-and-firmware)
 
 ## Board design and simulation
 
@@ -75,6 +75,12 @@ CAD files, 3D printing, CNC, circuit design and microcontrollers.
 | [Gridfinity Rebuilt](https://github.com/kennetek/gridfinity-rebuilt-openscad) | Parametric bins and compatible baseplates for organizing tools, fuses, connectors and fasteners. | Repository |
 | [MCAD for OpenSCAD](https://github.com/openscad/MCAD) | Legacy parametric mechanical library with gears, bearings, motors and hardware geometry. | Repository |
 | [NopSCADlib](https://github.com/nophead/NopSCADlib) | OpenSCAD mechanical and electronic component models with examples and project documentation tools. | Repository |
+
+## Parts inventory
+
+| Resource | Description | Type |
+| --- | --- | --- |
+| [Part-DB](https://github.com/Part-DB/Part-DB-server) | Self-hosted inventory for electronic components, quantities and storage locations. Offline use requires a local server. | Repository |
 
 ## Printable parts and models
 

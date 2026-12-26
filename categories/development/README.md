@@ -78,7 +78,7 @@ Package archives, language tools, containers, source code and documentation.
 | [Offline web docs](https://github.com/mdn/content) | MDN articles and examples on HTML, CSS and JavaScript. | Collection |
 | [Pro Git](https://git-scm.com/book/en/v2) | Complete Git book with downloadable editions. | Reference |
 | [Python docs](https://docs.python.org/3/download.html) | Complete Python reference and tutorials in offline formats. | Collection |
-| [RFC archive](https://www.rfc-editor.org/retrieve/bulk/) | Bulk retrieval methods for Internet protocol standards. | Collection |
+| [RFC archive](https://www.rfc-editor.org/series/rfc-download/) | Bulk retrieval methods for Internet protocol standards. | Collection |
 | [Unicode](https://www.unicode.org/Public/) | Character data tables, specifications and test files by version. | Collection |
 | [VSCodium](https://github.com/VSCodium/vscodium/releases) | Code editor binaries across desktop platforms. | Release |
 | [Zeal](https://zealdocs.org/download.html) | Offline programming documentation viewer. | Release |

@@ -11,7 +11,7 @@ Desktop and server images, single-board computers, routers and virtual machines.
 | Resource | Description | Type |
 | --- | --- | --- |
 | [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools) | ADB and Fastboot utilities for phone servicing. | Release |
-| [Armbian](https://www.armbian.com/download/) | Linux images for ARM single-board computers. | Release |
+| [Armbian](https://armbian.com/boards) | Linux images for ARM single-board computers. | Release |
 | [F-Droid](https://f-droid.org/en/packages/org.fdroid.fdroid/) | Android app catalog client with downloadable APKs. | Release |
 | [Raspberry Pi Imager](https://github.com/raspberrypi/rpi-imager/releases) | Imaging software for SD cards and USB drives. | Release |
 | [Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/) | Lite and desktop images for Pi boards. | Release |

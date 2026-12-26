@@ -24,8 +24,9 @@ Documents, fonts, browsers, graphics, audio and video.
 | Resource | Description | Type |
 | --- | --- | --- |
 | [7-Zip](https://www.7-zip.org/download.html) | File archive creation and extraction tools. | Release |
-| [Firefox offline installers](https://www.mozilla.org/en-US/firefox/all/) | Full web browsers by platform, branch and language. | Release |
+| [Firefox offline installers](https://www.firefox.com/en-US/download/all/) | Full web browsers by platform, branch and language. | Release |
 | [Google Fonts](https://github.com/google/fonts) | Openly licensed type families, metadata and licenses. | Repository |
 | [LibreOffice](https://www.libreoffice.org/download/download-libreoffice/) | Word processing, spreadsheets, presentations and PDF export. | Release |
+| [NAPS2](https://www.naps2.com/) | Document scanner for searchable PDFs. OCR language files may require a separate download. | Release |
 | [Pandoc](https://github.com/jgm/pandoc/releases) | Document converter for Markdown, HTML, EPUB and office documents. | Release |
 | [SumatraPDF](https://www.sumatrapdfreader.org/download-free-pdf-viewer) | Portable Windows reader for PDF, EPUB, DjVu and comics. | Release |

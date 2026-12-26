@@ -2,13 +2,13 @@
 
 Free software, manuals, maps and data for offline and off-grid projects. The directory links to the sources rather than storing the files here.
 
-[All 904 resources (CSV)](directory.csv) · [Offline search (HTML)](Outpost.html) · 20 December 2026
+[All 910 resources (CSV)](directory.csv) · [Offline search (HTML)](Outpost.html) · 26 December 2026
 
 ## Home and workshop
 
-- [Food, water and health](categories/food-water-health/README.md) (36): Gardening, livestock, preservation, drinking water, sanitation and first aid
+- [Food, water and health](categories/food-water-health/README.md) (39): Gardening, livestock, preservation, drinking water, sanitation and first aid
 - [Power, trades and preparedness](categories/power-trades/README.md) (26): Solar power, batteries, generators, repairs and emergency plans
-- [Fabrication and electronics](categories/fabrication-electronics/README.md) (49): CAD, 3D printing, circuits and microcontrollers
+- [Fabrication and electronics](categories/fabrication-electronics/README.md) (50): CAD, 3D printing, circuits and microcontrollers
 - [Historical trades](categories/historical-trades/README.md) (24): Older books on farming, machinery and handcrafts
 
 ## Maps and communications
@@ -24,7 +24,7 @@ Free software, manuals, maps and data for offline and off-grid projects. The dir
 - [Offline books and manuals](categories/books/README.md) (72): Encyclopedias, textbooks and developer manuals in ZIM format
 - [Offline Q&A](categories/qa/README.md) (48): Stack Exchange archives by subject
 - [History, culture and recreation](categories/history-culture/README.md) (53): Newspapers, photographs, music, films and games
-- [Data and research](categories/data-research/README.md) (37): Public datasets, research archives and analysis tools
+- [Data and research](categories/data-research/README.md) (38): Public datasets, research archives and analysis tools
 
 ## Computers and networks
 
@@ -33,7 +33,7 @@ Free software, manuals, maps and data for offline and off-grid projects. The dir
 - [Security and backups](categories/security-backups/README.md) (40): Encryption, monitoring, file verification and backups
 - [LAN infrastructure](categories/local-networks/README.md) (44): Local servers, shared storage, media and home automation
 - [Software mirrors and development](categories/development/README.md) (52): Package archives, containers, compilers and documentation
-- [Desktop applications](categories/desktop/README.md) (14): Office, graphics, audio and video software
+- [Desktop applications](categories/desktop/README.md) (15): Office, graphics, audio and video software
 
 ## Local AI
 

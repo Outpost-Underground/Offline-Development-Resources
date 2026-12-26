@@ -23,7 +23,7 @@ Digital libraries, course materials and tools for reading or hosting local copie
 
 | Resource | Description | Type |
 | --- | --- | --- |
-| [Core Knowledge](https://www.coreknowledge.org/curriculum/download-curriculum/) | K–8 student readers, teacher materials and skills units. | Collection |
+| [Core Knowledge](https://www.coreknowledge.org/download-free-curriculum/) | K–8 student readers, teacher materials and skills units. | Collection |
 | [CS Unplugged](https://www.csunplugged.org/en/) | Computer science activities that can be taught without computers. | Collection |
 | [Khan Academy offline options](https://www.khanacademy.org/downloads) | Publisher page for the mobile apps and offline video access options. | Reference |
 | [Kolibri](https://learningequality.org/kolibri/download/) | Offline learning platform with classes, assignments and local progress tracking. | Release |

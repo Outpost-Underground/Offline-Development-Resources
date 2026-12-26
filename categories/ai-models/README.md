@@ -89,7 +89,7 @@ Model files for text, images, search, speech and translation. Sizes refer to the
 | --- | --- | --- |
 | [Kokoro 82M](https://huggingface.co/hexgrad/Kokoro-82M/tree/main) | Speech synthesis for read-aloud books and accessibility with a choice of voice packs. | 327 MB main weights |
 | [Piper Lessac medium, US English](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/lessac/medium) | Compact voice for reading local documents, alerts and menus aloud on a CPU. | 63.2 MB weights |
-| [Qwen3 TTS 0.6B CustomVoice](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/tree/main) | Speech synthesis with preset voices in ten languages. | 1.81 GB main weights |
+| [Qwen3 TTS 0.6B CustomVoice](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/tree/main) | Speech synthesis with preset voices in ten languages. | 1.81 GB main weights + 682 MB speech tokenizer |
 
 ## Translation
 
