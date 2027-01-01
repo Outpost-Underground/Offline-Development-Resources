@@ -4,7 +4,16 @@
 
 Model files for text, images, search, speech and translation. Sizes refer to the examples in [directory.csv](../../directory.csv), not every version in a repository.
 
-[Coding assistants](#coding-assistants) · [Document and image models](#document-and-image-models) · [Large multimodal servers](#large-multimodal-servers) · [Multimodal assistants](#multimodal-assistants) · [Reasoning and agents](#reasoning-and-agents) · [Search and reranking](#search-and-reranking) · [Small assistants](#small-assistants) · [Speech recognition](#speech-recognition) · [Speech synthesis](#speech-synthesis) · [Translation](#translation)
+[Basalt model packs](#basalt-model-packs) · [Coding assistants](#coding-assistants) · [Document and image models](#document-and-image-models) · [Large multimodal servers](#large-multimodal-servers) · [Multimodal assistants](#multimodal-assistants) · [Reasoning and agents](#reasoning-and-agents) · [Search and reranking](#search-and-reranking) · [Small assistants](#small-assistants) · [Speech recognition](#speech-recognition) · [Speech synthesis](#speech-synthesis) · [Translation](#translation)
+
+## Basalt model packs
+
+These packs require Basalt and a supported NVIDIA Blackwell primary GPU. They are alternatives to the GGUF files.
+
+| Model | Description | Example size |
+| --- | --- | --- |
+| [Muse Glimmer 1.5 30B (Basalt NVFP4)](https://huggingface.co/jesdga/Muse-Glimmer-1.5-Basalt/tree/main) | Third-party Blackwell pack with tokenizer, vision and DFlash-2 for Basalt 0.10.0 or later. | 19.31 GB |
+| [Qwen4-35B-A3B (Basalt NVFP4)](https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt/tree/main) | Third-party Blackwell pack with tokenizer, vision and draft models for Basalt 0.7.0 or later. | 34.38 GB |
 
 ## Coding assistants
 
@@ -37,10 +46,12 @@ Model files for text, images, search, speech and translation. Sizes refer to the
 | [Gemma 4 31B IT](https://huggingface.co/unsloth/gemma-4-31B-it-GGUF/tree/main) | Dense model for technical writing, code and image analysis. | 18.3 GB + 1.2 GB vision |
 | [Ministral 3 8B Instruct 2512](https://huggingface.co/unsloth/Ministral-3-8B-Instruct-2512-GGUF/tree/main) | Multilingual Q&A over local excerpts, photos and document images. | 5.2 GB + 857 MB vision |
 | [Mistral Small 3.2 24B Instruct](https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF/tree/main) | Follows structured instructions, extracts information from images and supports tool calling. | 14.3 GB + 878 MB vision |
+| [Muse Glimmer 1.5 30B (GGUF)](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF/tree/main) | Meta model for text, code, images and video. Vision uses a separate projector. | 15.69 GB + 1.66 GB vision + 1.88 GB optional drafter |
 | [Nemotron 3 Nano Omni 30B A3B](https://huggingface.co/ggml-org/NVIDIA-Nemotron-3-Nano-Omni-30B-A3B-GGUF/tree/main) | Multimodal variant for text, screenshots and audio in compatible builds. | 22.4 GB + 1.74 GB media |
 | [Qwen3.5 35B A3B](https://huggingface.co/unsloth/Qwen3.5-35B-A3B-GGUF/tree/main) | Sparse model for multilingual document Q&A, code and local agent tasks. | 26.2 GB + 899 MB vision |
 | [Qwen3.5 9B](https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/tree/main) | Text and image model for diagrams, tables and technical documents. | 5.68 GB + 918 MB vision |
 | [Qwen3.6 27B](https://huggingface.co/unsloth/Qwen3.6-27B-GGUF/tree/main) | Repository-level coding assistance, screenshot analysis and reasoning over local references. | 16.8 GB + 928 MB vision |
+| [Qwen4-35B-A3B (GGUF)](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main) | Unsloth conversion of Qwen’s text and vision model. Both GGUF parts are required. | 35.18 GB (2 parts) + 899 MB vision |
 
 ## Reasoning and agents
 
@@ -67,13 +78,16 @@ Model files for text, images, search, speech and translation. Sizes refer to the
 
 | Model | Description | Example size |
 | --- | --- | --- |
+| [Gemma 3 270M IT (GGUF)](https://huggingface.co/unsloth/gemma-3-270m-it-GGUF/tree/main) | Compact instruction model for short text tasks. Gemma terms apply. | 253 MB |
 | [Gemma 4 E2B IT](https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/tree/main) | Compact instruction model for images, multilingual text and short audio in supported runtimes. | 3.11 GB + 986 MB media |
 | [Gemma 4 E4B IT](https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/tree/main) | Multilingual text, images and short audio recordings. | 4.98 GB + 990 MB media |
+| [LFM3-1.7B (GGUF)](https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/tree/main) | Liquid AI text model for local tool calls and structured responses. | 1.10 GB |
 | [Phi-4 Mini Instruct](https://huggingface.co/unsloth/Phi-4-mini-instruct-GGUF/tree/main) | Text assistant for tutoring, math exercises and short scripts. | 2.49 GB |
 | [Qwen3.5 0.8B](https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/tree/main) | Text classification and field extraction from short notes. | 533 MB + 205 MB vision |
 | [Qwen3.5 2B](https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/tree/main) | Text and image model for captions, summaries and short answers. | 1.28 GB + 668 MB vision |
 | [Qwen3.5 4B](https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/tree/main) | Text and image model for document summaries, questions and screenshots. | 2.74 GB + 672 MB vision |
 | [SmolLM2 1.7B Instruct](https://huggingface.co/bartowski/SmolLM2-1.7B-Instruct-GGUF/tree/main) | Compact English rewriting, extraction and short summaries on older CPUs. | 1.06 GB |
+| [SmolLM3 3B (GGUF)](https://huggingface.co/unsloth/SmolLM3-3B-GGUF/tree/main) | Multilingual text model with optional reasoning. | 1.92 GB |
 
 ## Speech recognition
 

@@ -2,7 +2,7 @@
 
 Free software, manuals, maps and data for offline and off-grid projects. The directory links to the sources rather than storing the files here.
 
-[All 910 resources (CSV)](directory.csv) · [Offline search (HTML)](Outpost.html) · 26 December 2026
+[All 930 resources (CSV)](directory.csv) · [Offline search (HTML)](Outpost.html) · 1 January 2027
 
 ## Home and workshop
 
@@ -37,7 +37,7 @@ Free software, manuals, maps and data for offline and off-grid projects. The dir
 
 ## Local AI
 
-- [AI models](categories/ai-models/README.md) (43): Text, images, search, speech and translation
-- [Local AI software](categories/ai-software/README.md) (44): Model runtimes, interfaces and document search
+- [AI models](categories/ai-models/README.md) (50): Text, images, search, speech and translation
+- [Local AI software](categories/ai-software/README.md) (57): Runtimes, interfaces, document search, fine-tuning and evaluation
 
 Some collections include paid items alongside the free material. Account requirements and terms of use vary by source.
